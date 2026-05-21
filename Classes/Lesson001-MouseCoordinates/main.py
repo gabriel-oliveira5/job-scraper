@@ -1,0 +1,10 @@
+import pyautogui
+import time
+
+while True:
+    posicao = pyautogui.position()  # Captura posição atual do mouse
+
+    print("X =", posicao.x) # Mostra coordenada X
+    print("Y =", posicao.y) # Mostra coordenada Y
+
+    time.sleep(1) # 1 em 1 segundo
