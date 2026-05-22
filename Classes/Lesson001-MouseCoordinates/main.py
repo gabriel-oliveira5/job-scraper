@@ -1,6 +1,8 @@
 import pyautogui
 import time
+import pyautogui
 
+print(pyautogui.size())
 while True:
     posicao = pyautogui.position()  # Captura posição atual do mouse
 
