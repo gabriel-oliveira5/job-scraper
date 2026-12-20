@@ -1,4 +1,4 @@
-# Python Automation Lab
+# Job Scraper
 
 🇧🇷 [Leia em português](README.pt-BR.md)
 
